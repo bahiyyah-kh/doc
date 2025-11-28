@@ -1,0 +1,19 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+.photo{
+    background-repeat: no-repeat;
+    background-size: cover;
+    display: flex;
+    min-width: 300px;
+    min-height: 400px;
+}
+.photo-details{
+    background-color: #F7F6F5;
+    text-align: center;
+    justify-content: center;
+    flex-direction: column;
+    padding: 50px;
+}
